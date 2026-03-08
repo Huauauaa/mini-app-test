@@ -1,0 +1,39 @@
+/* index.wxss */
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  box-sizing: border-box;
+  padding: 40rpx;
+}
+
+.userinfo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.userinfo-nickname {
+  color: #333;
+  font-size: 36rpx;
+  margin-top: 20rpx;
+}
+
+.avatar {
+  width: 160rpx;
+  height: 160rpx;
+  margin: 20rpx;
+  border-radius: 50%;
+  border: 4rpx solid #07c160;
+}
+
+.usermotto {
+  margin-top: 40rpx;
+}
+
+.user-motto {
+  font-size: 40rpx;
+  color: #333;
+}
